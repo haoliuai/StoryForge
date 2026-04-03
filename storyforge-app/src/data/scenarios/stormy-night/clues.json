@@ -1,0 +1,95 @@
+[
+  {
+    "id": "C01",
+    "name": "缺失的总钥匙",
+    "description": "前台钥匙挂板上，最显眼的那个钩子是空的。那是总钥匙的位置——能打开旅馆所有房间和地下室的那一把。老板娘说总钥匙通常是老板带的，但老板现在不见了。",
+    "location": "L01",
+    "discoveryMethod": "search",
+    "searchArea": "front_desk"
+  },
+  {
+    "id": "C02",
+    "name": "被调换的房间",
+    "description": "登记簿上，206房的住客「林小月」，原始登记的是201房，后来用另一支笔改成了206。改动的笔迹不是住客自己写的，而且201和206在同一层，但206更靠近楼梯间深处，距离大厅的视线更远。",
+    "location": "L01",
+    "discoveryMethod": "search",
+    "searchArea": "front_desk",
+    "skillCheck": { "skill": "perception", "difficulty": 2 }
+  },
+  {
+    "id": "C03",
+    "name": "赵明的半杯茶",
+    "description": "前台内侧小办公桌上，一杯半满的茉莉花茶还带着余温。茶里有一种极淡的异味，藏在花茶香气下面——像是某种粉末混在了里面。杯沿有指纹，杯底有轻微的沉淀，和正常花茶的沉淀颜色不一样。",
+    "location": "L01",
+    "discoveryMethod": "observation",
+    "searchArea": "front_desk",
+    "skillCheck": { "skill": "perception", "difficulty": 3, "relatedClues": ["C04"] }
+  },
+  {
+    "id": "C04",
+    "name": "老张亲眼所见",
+    "description": "老张终于说出了那句话，声音压得极低：「我……我看到她先去的。不是赵老板——是老板娘。她拿着什么东西，往地下室方向走的。那是停电之前，赵老板跟着去的，后来只有她一个人回来了。」",
+    "location": "L02",
+    "discoveryMethod": "dialogue",
+    "skillCheck": { "skill": "persuasion", "difficulty": 2, "relatedClues": ["C01", "C03"] }
+  },
+  {
+    "id": "C05",
+    "name": "林薇的植物图鉴",
+    "description": "一本《山地植物图鉴》，书页翻旧了，封面内页有用钢笔写的字迹：「赠小月——待你大了，妈妈带你去看世界所有的树。」有一枚书签夹在「松雾山区常见植物」那一页，是一朵压平的干花，不知道在那里多少年了。",
+    "location": "L06",
+    "discoveryMethod": "dialogue"
+  },
+  {
+    "id": "C06",
+    "name": "林薇的投资记录",
+    "description": "办公桌最下层抽屉里，一个旧文件夹。里面是一份手写借款协议的复印件，出借人「林薇」，借款方「松雾旅舍（赵明/陈慧）」，金额四十万，日期是十一年前。协议下方有一行用另一支笔加写的备注，字迹匆促：「此协议唯一有效副本由出借方保存。」——但这份复印件本身就说明了，出借方和借款方都留了版本。",
+    "location": "L03",
+    "discoveryMethod": "search",
+    "searchArea": "staff_desk"
+  },
+  {
+    "id": "C07",
+    "name": "林薇的信",
+    "description": "一封用普通信封装着的信，纸已经发黄，折痕很深，像是被人读了很多遍又折回去。信封上写着「如果我有什么意外，请转交小月」。信的正文只有几行：「我去松雾跟慧姐谈那笔钱。她不肯承认，说文件是假的。我手里有原件，她知道。如果你们看到这封信，找陈慧，找那份协议的原件——它就藏在这栋楼里某个地方，还没有被销毁。妈妈爱你，小月。」",
+    "location": "L06",
+    "discoveryMethod": "dialogue",
+    "requiredClues": ["C05", "C06"]
+  },
+  {
+    "id": "C08",
+    "name": "楼梯间的新鲜血迹",
+    "description": "地下室楼梯第三级台阶靠墙一侧，有暗红色液体的痕迹。用手电仔细看——是今晚刚沾上的，旁边地面的积尘被擦乱，像是有人摔倒后挣扎着移动过。血迹没有干透，延伸向楼梯更深处。",
+    "location": "L04",
+    "discoveryMethod": "observation",
+    "searchArea": "stairwell",
+    "skillCheck": { "skill": "perception", "difficulty": 1 }
+  },
+  {
+    "id": "C09",
+    "name": "发电机与遗落的玉镯",
+    "description": "发电机的主线路被干净利落地剪断，截面整齐，用的是专业剪线钳，不是蛮力——有人提前准备了工具，提前知道要做这件事。就在发电机底座旁边的地面上，有一枚旧玉镯，翠绿色，镯圈内侧有一个小缺口，像是多年前被硬物磕过留下的。这不是工人的东西。",
+    "location": "L07",
+    "discoveryMethod": "search",
+    "searchArea": "generator",
+    "requiredFlags": ["basement_accessible"],
+    "skillCheck": { "skill": "technical", "difficulty": 1, "relatedClues": ["C03", "C04"] }
+  },
+  {
+    "id": "C10",
+    "name": "赵明的证词",
+    "description": "赵明倚在发电机后方的墙角，腿已经不能站立，但意识清醒。他看着你，沉默了很久。然后开口了——他说的每一个字都像是放下了什么东西。他告诉你今晚发生了什么，十一年前发生了什么，陈慧做了什么，他自己做了什么，以及他一直知道但从未做的那件事。",
+    "location": "L07",
+    "discoveryMethod": "dialogue",
+    "requiredFlags": ["basement_accessible"]
+  },
+  {
+    "id": "C11",
+    "name": "食谱书里的旧照片",
+    "description": "一张从食谱书的页间滑落出来的旧照片，折叠过，折痕很深，像是被人取出来看了很多次又折回去。照片里的女人三十出头，笑容很干净，站在松雾旅馆大门口，背后是夏天的山。照片背面有两行字，一行是老张用铅笔写的：「林薇，二○一四年七月」。另一行是另一种笔迹，比较秀气：「谢谢你，德才。」——那是林薇自己写的，留给他的。",
+    "location": "L02",
+    "discoveryMethod": "search",
+    "searchArea": "recipe_shelf",
+    "skillCheck": { "skill": "perception", "difficulty": 1 }
+  }
+]

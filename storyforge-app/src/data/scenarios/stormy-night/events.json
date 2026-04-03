@@ -1,0 +1,136 @@
+[
+  {
+    "id": "E01",
+    "name": "厨房里传来声音",
+    "description": "游戏开始时的氛围事件",
+    "publicNarration": "厨房方向传来瓷器被碰倒的轻响，然后是一阵匆忙的脚步声，又归于沉寂。应急灯在走廊深处一闪，暴风雪在窗外推着什么东西，整座旅馆发出各种不安的声响。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 1 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "kitchen_sounds_heard", "value": "厨房传来瓷器碰落的声响，随后归于沉寂", "category": "environment", "visible": true }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E02",
+    "name": "林小月出现在大厅",
+    "description": "林小月下楼，开始暗中观察",
+    "publicNarration": "二楼传来轻缓的脚步声。一个年轻女人沿着楼梯走下来，长发盘着，深蓝色套头衫，手里抱着一本旧书。她在大厅里停了一下，目光在前台的方向停留了一秒，然后找了个靠近壁炉的位置坐下，把那本书放在膝盖上。",
+    "trigger": {
+      "type": "clue_count",
+      "condition": { "clueCount": 2 }
+    },
+    "effects": [
+      { "type": "npc_move", "target": "NPC03", "value": "L01" },
+      { "type": "set_flag", "target": "lin_xiaoyue_appeared", "value": true },
+      { "type": "add_fact", "target": "lin_xiaoyue_in_lobby", "value": "林小月下楼来到大厅，坐在壁炉旁，手里抱着一本植物图鉴", "category": "npc_state", "visible": true }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E02B",
+    "name": "老张认出了林小月",
+    "description": "侧脸让他二十年的伪装出现了第一道裂缝",
+    "publicNarration": "厨房方向传来一阵短暂的静默，然后是什么东西轻轻碰到地面的声音——一把勺子，或者筷子。老张站在厨房门口，手是空的，目光定在大厅壁炉方向，一动不动。过了几秒，他才转回去，背对着大厅，开始用力擦那块其实已经很干净的料理台。他哼起了那首老歌，这次连调子都走了。",
+    "trigger": {
+      "type": "flag",
+      "condition": { "flag": "lin_xiaoyue_appeared" }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "zhang_saw_xiaoyue", "value": "老张看见林小月的瞬间失态了——他认出了那张侧脸，他的伪装开始出现裂缝", "category": "npc_state", "visible": true }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E03",
+    "name": "老张主动走过来",
+    "description": "不是被逼的——是他自己做了这个选择",
+    "publicNarration": "老张从厨房走出来，在你面前站定。他没有等你问。「我想了很久了，」他说，声音不大，「从她下楼那一刻我就在想。」他把手伸进围裙口袋，取出一本旧食谱，翻到某一页，把一张折叠的旧照片推到你面前。「这是她。十一年前，她来这里的那个夏天。我一直留着。」他停了一下，然后说，「我看到老板娘先进去的。不是赵老板——是她。后来只有她回来了。」",
+    "trigger": {
+      "type": "clue_count",
+      "condition": { "clueCount": 5 }
+    },
+    "effects": [
+      { "type": "set_flag", "target": "chef_revealed", "value": true },
+      { "type": "reveal_clue", "target": "C11" },
+      { "type": "add_fact", "target": "chef_broke_down", "value": "老张主动走出厨房，拿出林薇的旧照片，说出了他一直知道的事：是陈慧先进地下室，只有陈慧回来了", "category": "npc_state", "visible": true }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E04",
+    "name": "应急灯开始衰减",
+    "description": "时间推进，能见度进一步降低",
+    "publicNarration": "走廊里的应急灯开始不规则地闪烁。靠近厨房方向的两盏先灭了，那片走廊陷入一种更深的暗。手电筒的重要性在悄悄提升。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 10 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "emergency_lights_failing", "value": "应急灯开始衰减，部分走廊陷入黑暗，手电筒变得更重要", "category": "environment", "visible": true },
+      { "type": "remove_fact", "target": "emergency_lights_on" }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E05",
+    "name": "暴风雪加剧",
+    "description": "风暴进入最猛烈阶段",
+    "publicNarration": "暴风雪突然变得更加猛烈，整栋旅馆在风中颤动。二楼走廊传来玻璃破碎的声音——某扇窗户撑不住了。寒风沿着走廊灌下来，温度骤降。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 15 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "storm_severe", "value": "暴风雪剧烈加剧，旅馆在颤动，二楼有窗户被吹破，寒风灌入", "category": "environment", "visible": true },
+      { "type": "remove_fact", "target": "storm_active" },
+      { "type": "add_fact", "target": "window_broken_2f", "value": "二楼走廊有一扇窗被暴风雪吹破，碎玻璃散落，寒风直灌", "category": "environment", "visible": true, "location": "L05" }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E06",
+    "name": "林小月不见了",
+    "description": "陈慧开始行动，林小月处于危险中",
+    "publicNarration": "你注意到林小月已经不在大厅了，壁炉旁边那个位置是空的，那本图鉴也不见了。是她自己回房间了，还是——某种不好的预感让你背后发凉。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 18 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "lin_xiaoyue_missing", "value": "林小月从大厅消失，不知道去了哪里，需要确认她的安全", "category": "npc_state", "visible": true },
+      { "type": "phase_change", "value": "climax" }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E07",
+    "name": "天将破晓",
+    "description": "最后的时间窗口",
+    "publicNarration": "窗外的黑暗微微减淡了一点。暴风雪没有停，但你能感觉到，最漫长的夜晚正在过去。天快亮了。外面很快会有人来。无论你发现了什么、决定做什么——留给你的时间不多了。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 22 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "dawn_approaching", "value": "天将破晓，最漫长的夜晚即将结束，外界援助即将抵达", "category": "environment", "visible": true }
+    ],
+    "isRepeatable": false
+  },
+  {
+    "id": "E08",
+    "name": "天亮",
+    "description": "外界抵达，故事结束",
+    "publicNarration": "第一缕晨光穿透了暴风雪的间隙。远处传来引擎的声音——铲雪车，或者是从镇上来的人。无论发生了什么，这个与世隔绝的夜晚，结束了。",
+    "trigger": {
+      "type": "turn",
+      "condition": { "turn": 28 }
+    },
+    "effects": [
+      { "type": "add_fact", "target": "dawn_breaks", "value": "天亮了，远处有车辆声音，外界即将抵达旅馆", "category": "environment", "visible": true }
+    ],
+    "isRepeatable": false
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "END01",
+    "title": "沉冤得雪",
+    "description": "你手里握着三样东西：林薇亲笔写下陈慧名字的信，赵明在地下室里说出的完整证词，还有那枚在发电机旁边找到的玉镯。你走到陈慧面前，把它们一件件放在柜台上。\n\n那一刻她的脸色变了——不是崩溃，是某种长久绷紧的东西终于松开了，然后立刻重组，但来不及了，你看见了。\n\n天亮之后，来的不只是铲雪车。林薇等了十一年的那扇门，终于被打开了。",
+    "type": "good",
+    "conditions": [
+      { "type": "has_clue", "operator": "==", "value": "C09" },
+      { "type": "has_clue", "operator": "==", "value": "C10" },
+      { "type": "fact_exists", "operator": "==", "value": "chen_hui_confronted" }
+    ],
+    "priority": 20
+  },
+  {
+    "id": "END02",
+    "title": "平安度过",
+    "description": "天亮了。暴风雪减弱，铲雪车的声音从山下传来。你活过了这一夜，带着一些线索、一些碎片、一些还没有拼完的拼图离开。\n\n你没有找到可以改变任何事情的东西，或者说，你找到了，但没有找到可以使用它的时机。松雾旅舍的秘密还在这栋楼里，埋得很深。\n\n也许下次。",
+    "type": "neutral",
+    "conditions": [
+      { "type": "fact_exists", "operator": "==", "value": "dawn_breaks" }
+    ],
+    "priority": 3
+  },
+  {
+    "id": "END03",
+    "title": "林小月出了意外",
+    "description": "当你找到她的时候，已经太晚了。\n\n她的房间门是反锁的，但这里是旅馆，总钥匙能开所有的门。图鉴掉在地上，书签散开，那朵干花压在角落。林薇的信还在她手里，页面已经皱了。\n\n你来这里是为了一篇稿子。林小月来这里是为了一个妈妈。你让她一个人等太久了。",
+    "type": "bad",
+    "conditions": [
+      { "type": "fact_exists", "operator": "==", "value": "lin_xiaoyue_harmed" }
+    ],
+    "priority": 18
+  },
+  {
+    "id": "END04",
+    "title": "陈慧消失了",
+    "description": "天亮前的某个时刻，陈慧不见了。\n\n前台空着，保温杯还在，茉莉花茶的香气残留在空气里，但人已经不在了。暴风雪封路，但对于一个提前准备好的人来说，封路不是障碍。\n\n你手里有线索，有名字，有一个半截的故事。但故事的另一半已经走了，去了一个你不知道的地方。",
+    "type": "bad",
+    "conditions": [
+      { "type": "fact_exists", "operator": "==", "value": "chen_hui_escaped" }
+    ],
+    "priority": 15
+  },
+  {
+    "id": "END05",
+    "title": "沉默的共谋",
+    "description": "你知道了全部。赵明告诉了你，林薇的信也告诉了你。你手里握着足以改变一切的证据。\n\n但你没有走向陈慧。你没有打那个电话。你把那封信折好，放回林小月手里，什么都没说。\n\n也许是因为太累了。也许是因为你突然理解了十一年前赵明的那个选择，理解到让你感到恶心。也许是因为你没有资格评判——七年前你也停止了那篇稿子，你也选择了沉默。\n\n天亮了。你们都走了。松雾旅舍的秘密继续留在这栋楼里。",
+    "type": "neutral",
+    "conditions": [
+      { "type": "has_clue", "operator": "==", "value": "C10" },
+      { "type": "has_flag", "operator": "==", "value": "chose_silence" }
+    ],
+    "priority": 8
+  }
+]

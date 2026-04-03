@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --color-bg: #0a0a0f;
+  --color-surface: #14141f;
+  --color-surface-light: #1e1e2e;
+  --color-text: #e0e0e8;
+  --color-text-dim: #8888a0;
+  --color-accent: #c0392b;
+  --color-accent-dim: #7b241c;
+  --color-warning: #d4a017;
+  --color-success: #27ae60;
+  --color-private: #8e44ad;
+  --kw-npc: #e67e22;
+  --kw-location: #27ae60;
+  --kw-area: #2ed8c4;
+  --kw-item: #f1c40f;
+  --kw-decoy: #2ed8c4;
+  /* shadcn variables — dark by default to match game theme */
+  --background: #0a0a0f;
+  --foreground: #e0e0e8;
+  --card: #14141f;
+  --card-foreground: #e0e0e8;
+  --popover: #1e1e2e;
+  --popover-foreground: #e0e0e8;
+  --primary: #c0392b;
+  --primary-foreground: #e0e0e8;
+  --secondary: #1e1e2e;
+  --secondary-foreground: #e0e0e8;
+  --muted: #1e1e2e;
+  --muted-foreground: #8888a0;
+  --accent: #1e1e2e;
+  --accent-foreground: #e0e0e8;
+  --destructive: #c0392b;
+  --border: #2a2a3e;
+  --input: #2a2a3e;
+  --ring: #c0392b;
+  --chart-1: #c0392b;
+  --chart-2: #d4a017;
+  --chart-3: #27ae60;
+  --chart-4: #8e44ad;
+  --chart-5: #e67e22;
+  --radius: 0.5rem;
+  --sidebar: #14141f;
+  --sidebar-foreground: #e0e0e8;
+  --sidebar-primary: #c0392b;
+  --sidebar-primary-foreground: #e0e0e8;
+  --sidebar-accent: #1e1e2e;
+  --sidebar-accent-foreground: #e0e0e8;
+  --sidebar-border: #2a2a3e;
+  --sidebar-ring: #c0392b;
+}
+
+.kw-highlight {
+  transition: border-bottom 0.15s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.kw-highlight:hover {
+  border-bottom: 1px dotted currentColor;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+}

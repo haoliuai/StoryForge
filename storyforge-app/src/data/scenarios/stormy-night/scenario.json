@@ -1,0 +1,52 @@
+{
+  "id": "stormy-night",
+  "title": "风暴停电夜",
+  "titleEn": "Storm Blackout Night",
+  "description": "暴风雪夜，你被困在一座山间旅馆。灯突然熄灭，老板失踪，备用电源被破坏，通讯中断。但这一切不是意外——有人精心策划了今晚。",
+  "setting": "松雾旅舍——一座位于偏远山区的旧式旅馆，三星级，勉强维持着体面。暴风雪封锁了所有道路，手机信号时有时无。旅馆内部弥漫着木质家具、壁炉灰烬和一种说不清来源的茉莉花茶香气。应急灯把走廊染成暗红色。",
+  "phases": [
+    {
+      "id": "blackout",
+      "name": "停电",
+      "description": "灯突然熄灭，一切陷入混乱"
+    },
+    {
+      "id": "exploration",
+      "name": "探索",
+      "description": "收集线索，了解旅馆内的情况"
+    },
+    {
+      "id": "escalation",
+      "name": "升级",
+      "description": "危险升级，真相逐渐浮现"
+    },
+    {
+      "id": "climax",
+      "name": "高潮",
+      "description": "关键抉择时刻"
+    },
+    {
+      "id": "resolution",
+      "name": "结局",
+      "description": "一切尘埃落定"
+    }
+  ],
+  "initialState": {
+    "phase": "blackout",
+    "powerStatus": "off",
+    "weatherStatus": "storm",
+    "startingLocationId": "L01",
+    "globalFlags": {},
+    "initialFacts": [
+      { "id": "power_out", "category": "environment", "description": "旅馆全面停电，只有走廊的应急灯在工作", "visible": true },
+      { "id": "storm_active", "category": "environment", "description": "外面暴风雪肆虐，所有出口被封锁，无法离开旅馆", "visible": true },
+      { "id": "emergency_lights_on", "category": "environment", "description": "应急灯每隔几米一盏，发出暗红色的光，角落和房间深处很暗", "visible": true },
+      { "id": "temperature_dropping", "category": "environment", "description": "旅馆内温度在缓慢下降，能看到自己呼出的白气", "visible": true },
+      { "id": "boss_missing", "category": "npc_state", "description": "旅馆老板赵明不见了，没有人知道他去了哪里", "visible": true },
+      { "id": "radio_dead", "category": "environment", "description": "通讯中断，手机没有信号，座机也打不通", "visible": true },
+      { "id": "time_deep_night", "category": "environment", "description": "深夜时分，距离天亮还有几个小时", "visible": true },
+      { "id": "fireplace_embers", "category": "environment", "description": "大厅壁炉里还有余烬在微微发光，是旅馆内仅剩的热源之一", "visible": true },
+      { "id": "jasmine_scent", "category": "environment", "description": "前台区域飘着一丝茉莉花茶的香气，若有若无", "visible": true }
+    ]
+  }
+}

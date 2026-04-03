@@ -1,0 +1,37 @@
+[
+  {
+    "id": "I01",
+    "name": "方远的采访本",
+    "description": "一本用了好几年的采访本，边角磨损了。里面夹着七年前的几页旧笔记——关于松雾旅舍附近有人失踪的报料，写了一半，戛然而止。旁边还夹着一张从报纸上裁下来的旧短讯，标题是「山区女子失踪案，警方排除刑事可能」。",
+    "location": "start"
+  },
+  {
+    "id": "I02",
+    "name": "备用手电筒",
+    "description": "前台后方找到的备用手电筒，还能用，电量不确定。有了它可以在暗处看清楚东西，对探索地下室尤其有用。",
+    "location": "L01",
+    "searchArea": "front_desk",
+    "effect": {
+      "type": "set_flag",
+      "target": "has_flashlight"
+    }
+  },
+  {
+    "id": "I03",
+    "name": "地下室钥匙",
+    "description": "从员工储物柜里找到的一把旧钥匙，标签上写着「B1备用」，字迹已经褪色。这把钥匙能打开通往发电机房深处的金属门。",
+    "location": "L03",
+    "searchArea": "lockers",
+    "effect": {
+      "type": "set_flag",
+      "target": "basement_accessible"
+    }
+  },
+  {
+    "id": "I04",
+    "name": "陈慧的玉镯",
+    "description": "一枚旧玉镯，翠绿色，镯圈内侧有一个小缺口，像是多年前被硬物磕过。捡起来之后你意识到，你好像在什么人手腕上见过这个。",
+    "location": "L07",
+    "searchArea": "generator"
+  }
+]

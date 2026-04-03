@@ -1,0 +1,62 @@
+[
+  {
+    "id": "T01",
+    "name": "七年前那条线索",
+    "description": "总钥匙不见了……这个细节，和七年前那份报料里的某个词对上了。当时你被叫停，稿子没有写完。这一次，旅馆还是那座旅馆，暴风雪还是那种暴风雪。你已经在这里了。",
+    "unlockedByClue": "C01",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "perception", "value": 1 }
+    ]
+  },
+  {
+    "id": "T02",
+    "name": "她的反应不对",
+    "description": "老板娘说她担心老板，但她的手是稳的。一个真正不知道发生了什么的人，不会这么平静。你做了十年记者，见过很多种担心——真的和假的，你分得出来。这个是假的。",
+    "unlockedByClue": "C04",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "persuasion", "value": 1 }
+    ]
+  },
+  {
+    "id": "T03",
+    "name": "林薇是个真实的人",
+    "description": "「待你大了，妈妈带你去看世界所有的树。」那本图鉴里的字，林薇写的。你的报道里她只是一个名字，但她有她爱的东西，有她没讲完的故事，有一个女儿等了十一年。这让你感到一种你已经很久没有感到的愤怒。",
+    "unlockedByClue": "C05",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "courage", "value": 1 }
+    ]
+  },
+  {
+    "id": "T04",
+    "name": "这是一个计划",
+    "description": "剪线钳，专业工具，干净的截面。这不是慌乱之中的破坏，是提前准备好的动作。整个今晚——停电、混乱、老板失踪——都是计划的一部分。有人知道今晚会发生什么。",
+    "unlockedByClue": "C09",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "technical", "value": 1 }
+    ]
+  },
+  {
+    "id": "T06",
+    "name": "「谢谢你，德才。」",
+    "description": "照片背面是林薇的字迹。她谢谢他，说他是个好人。他把这张照片折了又折，夹在书里带了十一年。他知道她说的是对的，也知道自己后来配不上那句话。但他今晚走出来了。也许配不上，但他走出来了。",
+    "unlockedByClue": "C11",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "persuasion", "value": 1 }
+    ]
+  },
+  {
+    "id": "T05",
+    "name": "她等了十一年",
+    "description": "「妈妈爱你，小月。」那封信的最后一行。林小月已经读了不知道多少遍，折痕深得像是纸本身的纹路。你来这里是为了一篇旅游稿。她来这里是为了一个妈妈，一个还没有答案的问题，一个她要替自己和她妈妈关上的门。",
+    "unlockedByClue": "C07",
+    "internalizationRounds": 1,
+    "effects": [
+      { "type": "skill_bonus", "target": "persuasion", "value": 1 }
+    ]
+  }
+]

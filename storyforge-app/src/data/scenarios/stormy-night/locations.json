@@ -1,0 +1,99 @@
+[
+  {
+    "id": "L01",
+    "name": "大厅/前台",
+    "nameEn": "Lobby / Front Desk",
+    "description": "旅馆的入口大厅。前台柜台上散落着文件，钥匙挂板挂在右侧墙上，应急灯把一切染成暗红色。角落的旧沙发旁，壁炉里的余烬还在微微发光，是整栋楼最接近温暖的地方。茉莉花茶的香气从前台方向飘来，来源是柜台内侧的一个保温杯——老板娘陈慧坐在那里，表情比这个夜晚更难读懂。",
+    "connectedTo": ["L02", "L03", "L05"],
+    "searchableAreas": [
+      { "id": "front_desk", "name": "前台柜台", "description": "柜台上有登记簿、钥匙挂板和几个抽屉，内侧有个小办公桌" },
+      { "id": "lobby_sofa", "name": "大厅沙发区", "description": "角落的旧沙发和茶几，壁炉旁边，旧照片挂在墙上" },
+      { "id": "fireplace", "name": "壁炉", "description": "壁炉台上放着几张旧合影和一些装饰品，余烬还有热度" }
+    ],
+    "mapPosition": { "x": 120, "y": 120 },
+    "floor": "1F"
+  },
+  {
+    "id": "L02",
+    "name": "厨房",
+    "nameEn": "Kitchen",
+    "description": "旅馆的厨房，弥漫着铁锅、清洁剂和某种说不清楚的腥味混合的气息。灶台上还放着没收拾的餐具，冷藏柜靠着备用电池嗡嗡地运转。老张缩在料理台旁边，手里攥着一块抹布，攥得指节发白。他今晚哼错了好几次那首老歌的词，但调子是对的。",
+    "connectedTo": ["L01", "L03"],
+    "searchableAreas": [
+      { "id": "kitchen_counter", "name": "灶台和料理台", "description": "各种厨具和未清洗的餐具，料理台下方有几个柜子" },
+      { "id": "kitchen_floor", "name": "厨房地面", "description": "地砖缝隙里有一些陈年痕迹，不像是寻常厨房会有的颜色" },
+      { "id": "recipe_shelf", "name": "食谱架", "description": "靠墙的架子上摆着几本旧食谱和调料瓶" }
+    ],
+    "mapPosition": { "x": 300, "y": 80 },
+    "floor": "1F"
+  },
+  {
+    "id": "L03",
+    "name": "员工区/休息室",
+    "nameEn": "Staff Area / Break Room",
+    "description": "员工休息区，几张简陋的桌椅，储物柜靠着一面墙，公告板贴满了值班表和旧通知。靠里有一张办公桌，抽屉堆着文件。角落通往地下室的走廊入口用一道门隔着，门上贴着褪色的「员工专用」标签，门缝里透出一股潮湿的气味。",
+    "connectedTo": ["L01", "L02", "L04"],
+    "searchableAreas": [
+      { "id": "lockers", "name": "储物柜", "description": "几个铁皮储物柜，大部分没锁，里面放着员工的私人物品" },
+      { "id": "bulletin_board", "name": "公告板", "description": "贴满值班表、通知和便条，有些纸已经发黄" },
+      { "id": "staff_desk", "name": "办公桌", "description": "角落的办公桌，抽屉里积着多年的文件" }
+    ],
+    "mapPosition": { "x": 300, "y": 200 },
+    "floor": "1F"
+  },
+  {
+    "id": "L04",
+    "name": "地下室入口",
+    "nameEn": "Basement Entrance",
+    "description": "一扇厚重的防火门已经打开，门后是向下延伸的水泥楼梯。楼梯间比想象中更冷，空气里有霉味和一股不知从哪来的铁锈气息。墙上的抹灰层剐掉了一块，露出里面的红砖——痕迹的位置不高，像是什么东西撞上去的，或者是有人挣扎时抓到了墙。",
+    "connectedTo": ["L03", "L07"],
+    "searchableAreas": [
+      { "id": "stairwell", "name": "楼梯间", "description": "向下延伸的水泥楼梯，墙壁和台阶上可能有痕迹" },
+      { "id": "basement_door", "name": "防火门背面", "description": "门背面有一些划痕和手印" }
+    ],
+    "mapPosition": { "x": 300, "y": 320 },
+    "floor": "B1"
+  },
+  {
+    "id": "L05",
+    "name": "二楼走廊",
+    "nameEn": "Second Floor Corridor",
+    "description": "昏暗的走廊，两侧是客房门。地毯已经磨损，应急灯每隔几米一盏，把走廊切割成明暗交替的区域。走廊一头是楼梯口，另一头的深处有一扇没有房号的门，始终关着。201、206这些数字贴在客房门上，油漆有些剥落。",
+    "connectedTo": ["L01", "L06"],
+    "searchableAreas": [
+      { "id": "corridor_floor", "name": "走廊地面", "description": "磨损的地毯，注意看有没有什么遗落的东西" },
+      { "id": "end_door", "name": "走廊尽头的无名门", "description": "一扇没有房号的门，紧闭，门缝没有透光" }
+    ],
+    "mapPosition": { "x": 80, "y": 280 },
+    "floor": "2F"
+  },
+  {
+    "id": "L06",
+    "name": "客房区",
+    "nameEn": "Guest Rooms",
+    "description": "二楼的客房区域。你住的是203房，行李还放在那里。206房住着林小月——如果你没有找她说话，那扇门始终关着，偶尔能听见里面轻微的动静，像是有人在翻东西。其他房间的门都是锁着的，没有人应答。",
+    "connectedTo": ["L05"],
+    "searchableAreas": [
+      { "id": "own_room", "name": "自己的房间（203）", "description": "你住的房间，行李还在，采访本放在床头" },
+      { "id": "room_206", "name": "206房（林小月）", "description": "林小月住的房间，门关着，可以敲门" },
+      { "id": "other_rooms", "name": "其他客房", "description": "其他房间，门锁着，无人应答" }
+    ],
+    "mapPosition": { "x": 80, "y": 380 },
+    "floor": "2F"
+  },
+  {
+    "id": "L07",
+    "name": "地下室/发电机房",
+    "nameEn": "Basement / Generator Room",
+    "description": "楼梯尽头，一道沉重的金属门推开后是地下室深处。空气沉闷，充满机油、铁锈和一股烧焦的气味。备用发电机的铁壳在手电光下反射出冷硬的光，线路明显被动过了手脚。地面上有一摊暗色的东西，你需要走近才能看清楚。",
+    "connectedTo": ["L04"],
+    "requiredFlags": ["basement_accessible"],
+    "searchableAreas": [
+      { "id": "generator", "name": "发电机", "description": "主发电机，线路状态异常" },
+      { "id": "basement_floor", "name": "地下室地面", "description": "混凝土地面，有某些痕迹" },
+      { "id": "back_corner", "name": "发电机后方角落", "description": "发电机背面与墙壁之间的空隙，光线最暗" }
+    ],
+    "mapPosition": { "x": 300, "y": 420 },
+    "floor": "B1"
+  }
+]

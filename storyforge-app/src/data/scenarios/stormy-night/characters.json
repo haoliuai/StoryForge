@@ -1,0 +1,26 @@
+[
+  {
+    "id": "R01",
+    "name": "方远",
+    "nameEn": "Fang Yuan",
+    "publicIdentity": "城市周刊的记者，因暴风雪被困在旅馆",
+    "secretBackground": "七年前还是实习生的时候，你接到一个匿名报料，说松雾旅舍附近有人失踪，可能不是意外。你跟了三天线索，写了一半稿子，被主编叫停了。主编说来源不可靠，你追问，他说这个事不要碰。那半篇稿子你一直夹在采访本里，没有扔。今晚来这里做一篇旅游淡季体验稿——是的，就是这么无聊的选题。但今晚出发前，你收到一条陌生号码发来的短信，只有一行字：「如果你还记得那件事，今晚去松雾。」你不知道是谁发的，但你来了。",
+    "personalObjective": "弄清楚七年前那条线索指向的是什么，弄清楚今晚这座旅馆里发生了什么",
+    "baseSkills": {
+      "perception": 4,
+      "persuasion": 2,
+      "courage": 3,
+      "technical": 1,
+      "stealth": 2
+    },
+    "skills": {
+      "perception": 4,
+      "persuasion": 2,
+      "courage": 3,
+      "technical": 1,
+      "stealth": 2
+    },
+    "maxSkillLevel": 5,
+    "startingItems": ["I01"]
+  }
+]
